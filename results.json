@@ -1,0 +1,291 @@
+{
+  "raw_count": 119390,
+  "raw_canceled": 44224,
+  "missing": {
+    "hotel": 0,
+    "is_canceled": 0,
+    "lead_time": 0,
+    "arrival_date_year": 0,
+    "arrival_date_month": 0,
+    "arrival_date_week_number": 0,
+    "arrival_date_day_of_month": 0,
+    "stays_in_weekend_nights": 0,
+    "stays_in_week_nights": 0,
+    "adults": 0,
+    "children": 4,
+    "babies": 0,
+    "meal": 0,
+    "country": 488,
+    "market_segment": 0,
+    "distribution_channel": 0,
+    "is_repeated_guest": 0,
+    "previous_cancellations": 0,
+    "previous_bookings_not_canceled": 0,
+    "reserved_room_type": 0,
+    "assigned_room_type": 0,
+    "booking_changes": 0,
+    "deposit_type": 0,
+    "agent": 16340,
+    "company": 112593,
+    "days_in_waiting_list": 0,
+    "customer_type": 0,
+    "adr": 0,
+    "required_car_parking_spaces": 0,
+    "total_of_special_requests": 0,
+    "reservation_status": 0,
+    "reservation_status_date": 0
+  },
+  "duplicates": 31994,
+  "no_guests": 180,
+  "negative_adr": 1,
+  "analysis_count": 119209,
+  "dedup_rate": 0.27489816467572886,
+  "raw_rate": 0.37041628277075134,
+  "clean_rate": 0.37076898556317056,
+  "value": 42714213.15,
+  "canceled_value": 16727237.12,
+  "test_exposure": 3557415.7097781864,
+  "frci": 0.4082959928160443,
+  "split": [
+    71298,
+    23720,
+    24191
+  ],
+  "models": {
+    "Logistic regression": {
+      "accuracy": 0.7808275805051466,
+      "precision": 0.9298939047222801,
+      "recall": 0.4737678855325914,
+      "f1": 0.6277208257267238,
+      "auc": 0.8274159358599587,
+      "brier": 0.15014077170026635,
+      "confusion": [
+        [
+          14419,
+          337
+        ],
+        [
+          4965,
+          4470
+        ]
+      ],
+      "params": {
+        "logisticregression__C": 1
+      },
+      "cv_auc": 0.8057265721201761
+    },
+    "Decision tree": {
+      "accuracy": 0.7804968790045885,
+      "precision": 0.8505864354920959,
+      "recall": 0.5303656597774244,
+      "f1": 0.6533490011750881,
+      "auc": 0.8386815857683142,
+      "brier": 0.1472440080373022,
+      "confusion": [
+        [
+          13877,
+          879
+        ],
+        [
+          4431,
+          5004
+        ]
+      ],
+      "params": {
+        "decisiontreeclassifier__max_depth": 8
+      },
+      "cv_auc": 0.8185653127988582
+    },
+    "Random forest": {
+      "accuracy": 0.7842586085734364,
+      "precision": 0.7968177978034356,
+      "recall": 0.5997880233174351,
+      "f1": 0.684404668319526,
+      "auc": 0.8510162231978283,
+      "brier": 0.1420427047562889,
+      "confusion": [
+        [
+          13313,
+          1443
+        ],
+        [
+          3776,
+          5659
+        ]
+      ],
+      "params": {
+        "randomforestclassifier__max_depth": 12
+      },
+      "cv_auc": 0.8353371932808044
+    }
+  },
+  "validation": {
+    "Logistic regression": {
+      "accuracy": 0.7749156829679595,
+      "precision": 0.9105213715359324,
+      "recall": 0.4388228636106395,
+      "f1": 0.592224852974872,
+      "auc": 0.8094162014417647,
+      "brier": 0.15458609499016043,
+      "confusion": [
+        [
+          14504,
+          381
+        ],
+        [
+          4958,
+          3877
+        ]
+      ]
+    },
+    "Decision tree": {
+      "accuracy": 0.776264755480607,
+      "precision": 0.8370271303018724,
+      "recall": 0.4958687040181098,
+      "f1": 0.6227876892458597,
+      "auc": 0.8233907115464933,
+      "brier": 0.1507076344269036,
+      "confusion": [
+        [
+          14032,
+          853
+        ],
+        [
+          4454,
+          4381
+        ]
+      ]
+    },
+    "Random forest": {
+      "accuracy": 0.773397976391231,
+      "precision": 0.767387944358578,
+      "recall": 0.5619694397283531,
+      "f1": 0.6488075792224763,
+      "auc": 0.8383953034384154,
+      "brier": 0.14598387976194718,
+      "confusion": [
+        [
+          13380,
+          1505
+        ],
+        [
+          3870,
+          4965
+        ]
+      ]
+    }
+  },
+  "best": "Random forest",
+  "prob_thresholds": [
+    0.14352009623959855,
+    0.46663174645599625
+  ],
+  "value_thresholds": [
+    188.39999999999998,
+    369.0
+  ],
+  "coverage": [
+    {
+      "fraction": 0.05,
+      "probability": 0.06495873612721136,
+      "probability_false_alert": 0.0,
+      "financial": 0.2610664866449373,
+      "financial_false_alert": 0.33884297520661155,
+      "hybrid": 0.25674449317178655,
+      "hybrid_false_alert": 0.3231404958677686
+    },
+    {
+      "fraction": 0.1,
+      "probability": 0.16351160299575562,
+      "probability_false_alert": 0.0,
+      "financial": 0.3949760616193127,
+      "financial_false_alert": 0.3165289256198347,
+      "hybrid": 0.38484152272125394,
+      "hybrid_false_alert": 0.33223140495867765
+    },
+    {
+      "fraction": 0.2,
+      "probability": 0.4558603242437731,
+      "probability_false_alert": 0.07542880760487702,
+      "financial": 0.5831011805709859,
+      "financial_false_alert": 0.32486050836949787,
+      "hybrid": 0.5726522207409597,
+      "hybrid_false_alert": 0.35957842529448236
+    },
+    {
+      "fraction": 0.3,
+      "probability": 0.646809275772747,
+      "probability_false_alert": 0.20901074676219344,
+      "financial": 0.7126272649329173,
+      "financial_false_alert": 0.35643427941581707,
+      "hybrid": 0.7099391053769828,
+      "hybrid_false_alert": 0.3703499586662993
+    },
+    {
+      "fraction": 0.5,
+      "probability": 0.831713979904773,
+      "probability_false_alert": 0.3650793650793651,
+      "financial": 0.8819077015549632,
+      "financial_false_alert": 0.3989748677248677,
+      "hybrid": 0.8830602754197152,
+      "hybrid_false_alert": 0.40410052910052907
+    },
+    {
+      "fraction": 1,
+      "probability": 1.0,
+      "probability_false_alert": 0.6099789177793394,
+      "financial": 0.9999999999999999,
+      "financial_false_alert": 0.6099789177793394,
+      "hybrid": 1.0,
+      "hybrid_false_alert": 0.6099789177793394
+    }
+  ],
+  "stats": {
+    "hotel": {
+      "chi2": 2239.2690883919777,
+      "p": 0.0,
+      "df": 1,
+      "cramers_v": 0.1370561790470739
+    },
+    "deposit_type": {
+      "chi2": 27641.05843577091,
+      "p": 0.0,
+      "df": 2,
+      "cramers_v": 0.48152940421088325
+    },
+    "distribution_channel": {
+      "chi2": 3741.3203618001035,
+      "p": 0.0,
+      "df": 4,
+      "cramers_v": 0.17715684053505287
+    },
+    "lead_time": {
+      "t": 98.93869407662486,
+      "p": 0.0,
+      "mean_canceled": 144.88626439512205,
+      "mean_other": 80.08049593387548,
+      "cohen_d": 0.6127018222879277
+    }
+  },
+  "features": [
+    "hotel",
+    "lead_time",
+    "arrival_date_month",
+    "nights",
+    "guests",
+    "meal",
+    "market_segment",
+    "distribution_channel",
+    "is_repeated_guest",
+    "previous_cancellations",
+    "previous_bookings_not_canceled",
+    "reserved_room_type",
+    "deposit_type",
+    "customer_type",
+    "adr"
+  ],
+  "hotel_rates": {
+    "City Hotel": 0.4178593534858457,
+    "Resort Hotel": 0.2776806672326824
+  }
+}
