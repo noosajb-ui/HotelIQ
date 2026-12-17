@@ -25,4 +25,10 @@ Five test cases passed, including:
 
 A floating-point parsing issue at exact probability tertile boundaries was identified during testing. The application and reconciliation tests use pandas' round-trip CSV parsing to preserve the model's saved probability values; all 24,191 stored priority labels now reconcile. This does not modify the model, score file or report findings.
 
-Streamlit started successfully in headless server mode. Visual inspection through a browser could not be completed in this environment; the interaction tests above were executed programmatically. No screenshots are claimed as evidence. Public GitHub publication and verification of an external repository URL have not yet been performed.
+## Deployment Validation
+
+HotelIQ was successfully deployed on Streamlit Community Cloud on 17 December 2026.
+
+Live application: https://hoteliq-project-analytics.streamlit.app/
+
+Browser validation confirmed the Executive Overview, Booking Risk Predictor, and Revenue Protection Simulator. Screenshots and test results are documented in Appendix C of the final project report.
