@@ -2,6 +2,13 @@
 
 HotelIQ is an academic decision-support prototype for IS 6114 Data Analytics. It combines cancellation prediction with gross booking-value exposure to help an operations team prioritize the limited bookings it can review. It is **not** a live hotel management system and does not estimate realized revenue loss or demonstrated intervention savings.
 
+## Live Application
+
+HotelIQ is successfully deployed on Streamlit Community Cloud.
+
+[Launch HotelIQ](https://hoteliq-project-analytics.streamlit.app/)
+
+The application provides eight interactive pages for data analytics, cancellation prediction, financial risk management, and AI governance.
 ## Key results
 
 | Indicator | Observed result / scope |
